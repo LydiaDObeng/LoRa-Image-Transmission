@@ -1,0 +1,21 @@
+Item,Component,Specification,Quantity,Unit Price (USD),Total (USD),Notes,Purchase Link
+1,Raspberry Pi 4 Model B,4GB RAM,2,55.00,110.00,Main processing unit for TX and RX,https://www.raspberrypi.com/products/raspberry-pi-4-model-b/
+2,LoRa SX1276 Module,RFM95W compatible - 915 MHz,2,15.00,30.00,LoRa radio module with SPI interface,https://www.adafruit.com/product/3072
+3,Antenna (Transmitter),915 MHz Omnidirectional - 5dBi - 13.8 inches,1,12.00,12.00,Shorter antenna for transmitter station,https://www.amazon.com/dp/B086ZG5WBR
+4,Antenna (Receiver),915 MHz Omnidirectional - 8dBi - 43.3 inches,1,25.00,25.00,Longer antenna for better reception,https://www.amazon.com/dp/B08LNLNZLP
+5,SMA to U.FL Cable,U.FL/IPX to SMA Female Pigtail,2,4.00,8.00,Connects LoRa module to antenna,https://www.amazon.com/dp/B01AJQ33Y4
+6,Raspberry Pi Camera Module,V2 - 8 Megapixel,1,25.00,25.00,Optional - for capturing images,https://www.raspberrypi.com/products/camera-module-v2/
+7,MicroSD Card,32GB Class 10,2,10.00,20.00,For Raspberry Pi OS and storage,https://www.amazon.com/dp/B06XWN9Q99
+8,Power Supply,5V 3A USB-C,2,10.00,20.00,Powers Raspberry Pi,https://www.raspberrypi.com/products/type-c-power-supply/
+9,Jumper Wires,Female-to-Female Dupont Wires,1 pack,6.00,6.00,For connecting LoRa module to Pi GPIO,https://www.amazon.com/dp/B07GD2BWPY
+10,Breadboard,Half-size 400 tie points,2,5.00,10.00,For prototyping connections,https://www.amazon.com/dp/B07DL13RZH
+11,Enclosure,Weatherproof project box,2,8.00,16.00,Optional - for outdoor deployment,https://www.amazon.com/dp/B07WCRG9N9
+12,SMA Antenna Connector,SMA Female Bulkhead Mount,2,3.00,6.00,Optional - for mounting antenna on enclosure,https://www.amazon.com/dp/B07PQKPG9K
+,,,,,,,
+,,,TOTAL,,288.00,,
+,,,,,,,
+NOTES:,,,,,,,
+"- Prices are approximate and may vary by supplier",,,,,,,
+"- 915 MHz frequency is for US ISM band. Use 868 MHz for Europe",,,,,,,
+"- Higher gain receiver antenna improves range significantly",,,,,,,
+"- Camera module is optional if using pre-captured images",,,,,,,

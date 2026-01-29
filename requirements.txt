@@ -1,0 +1,25 @@
+# LoRa Image Transmission System & LoRaWAN Flood Monitoring
+# Python Dependencies
+# 
+# Author: Lydia Dede Obeng
+# Norfolk State University
+
+# Core dependencies
+Pillow>=9.0.0          # Image processing
+spidev>=3.5            # SPI communication for LoRa module
+RPi.GPIO>=0.7.1        # Raspberry Pi GPIO control
+
+# Sensor libraries
+adafruit-circuitpython-dht>=3.7.0     # DHT22 temperature/humidity sensor
+adafruit-circuitpython-ads1x15>=2.2.0 # ADS1115 ADC for water sensor
+
+# Serial communication
+pyserial>=3.5          # Serial port for RAK811 LoRa module
+
+# Utilities
+numpy>=1.21.0          # Numerical operations
+matplotlib>=3.5.0      # Data visualization (optional)
+
+# Testing
+pytest>=7.0.0          # Unit testing
+pytest-cov>=3.0.0      # Coverage reporting
